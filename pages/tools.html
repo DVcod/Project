@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инструменты</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="../index.html"><span class="brand-mark">ЗИ</span><span>Профессия защиты</span></a>
+      <button class="nav-toggle" aria-label="Открыть меню">☰</button>
+      <div class="nav-links">
+        <a href="../index.html">Главная</a>
+        <a href="responsibilities.html">Работа</a>
+        <a href="hard-skills.html">Hard skills</a>
+        <a href="soft-skills.html">Soft skills</a>
+        <a href="student-start.html">Старт студенту</a>
+        <a href="er-telecom.html">ЭР-Телеком</a>
+        <a class="active" href="tools.html">Инструменты</a>
+        <a href="growth.html">Рост</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero" style="--page-image:url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1700&q=80')">
+      <div class="page-hero-inner">
+        <div class="breadcrumb">Главная / Инструменты</div>
+        <h1>Инструменты инженера: что за что отвечает</h1>
+        <p class="lead">Средства защиты можно представить как команду: одни фильтруют трафик, другие собирают события, третьи защищают компьютеры и данные.</p>
+      </div>
+    </section>
+
+    <section class="section soft-pattern">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <h2>Выберите систему защиты</h2>
+            <p>Нажмите на кнопку и посмотрите простое объяснение: зачем нужен инструмент и что с ним делает инженер.</p>
+          </div>
+        </div>
+        <div class="tool-system">
+          <div class="tool-selector">
+            <button class="chip-btn active" data-target="#tool-text" data-text="Firewall — это сетевой фильтр. Он решает, какие соединения можно пропустить, а какие нужно заблокировать. Инженер проверяет правила, исключения, журналы блокировок и влияние изменений на сервисы.">Firewall</button>
+            <button class="chip-btn" data-target="#tool-text" data-text="SIEM — это центр сбора событий. Он получает логи от серверов, сетевого оборудования и средств защиты. Инженер следит, чтобы события поступали, а важные алерты не терялись среди шума.">SIEM</button>
+            <button class="chip-btn" data-target="#tool-text" data-text="EDR защищает рабочие станции и серверы. Он замечает подозрительные процессы, изоляцию хоста, карантин файлов и действия на компьютере. Инженер проверяет агентов, политики и реакции.">EDR</button>
+            <button class="chip-btn" data-target="#tool-text" data-text="DLP помогает не допустить утечки важных данных. Она контролирует отправку файлов, почту, внешние носители и правила обработки информации. Инженер настраивает политики так, чтобы защита не мешала нормальной работе.">DLP</button>
+            <button class="chip-btn" data-target="#tool-text" data-text="VPN дает защищенный удаленный доступ. Инженер проверяет пользователей, сертификаты, туннели, журналы входа и стабильность подключения.">VPN</button>
+          </div>
+          <article class="tool-detail">
+            <span class="tool-badge">простыми словами</span>
+            <h3>Как читать этот раздел</h3>
+            <p id="tool-text">Firewall — это сетевой фильтр. Он решает, какие соединения можно пропустить, а какие нужно заблокировать. Инженер проверяет правила, исключения, журналы блокировок и влияние изменений на сервисы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <h2>Что именно делает инженер</h2>
+            <p>Не просто “смотрит в консоль”, а поддерживает понятный цикл эксплуатации.</p>
+          </div>
+        </div>
+        <div class="mini-flow">
+          <div><span>1</span><strong>Смотрит состояние</strong><p>доступны ли консоли, агенты, лицензии, обновления и каналы отправки событий.</p></div>
+          <div><span>2</span><strong>Разбирает событие</strong><p>проверяет журнал, время, пользователя, адрес, правило и затронутый сервис.</p></div>
+          <div><span>3</span><strong>Меняет аккуратно</strong><p>вносит правку по заявке, тестирует результат и держит план отката.</p></div>
+          <div><span>4</span><strong>Фиксирует результат</strong><p>обновляет инструкцию, комментарий в заявке и передает важное команде.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-pattern">
+      <div class="section-inner">
+        <div class="section-head">
+          <div>
+            <h2>Инструмент и пример задачи</h2>
+            <p>Так проще понять, где система применяется в реальной работе.</p>
+          </div>
+        </div>
+        <div class="tool-cards">
+          <article class="card"><h3>Firewall</h3><p>После изменения правила часть сервиса стала недоступна. Инженер проверяет порядок правил, адреса, порты и журнал блокировок.</p></article>
+          <article class="card"><h3>SIEM</h3><p>В систему перестали поступать события с сервера. Инженер проверяет агент, время, сеть и настройки отправки логов.</p></article>
+          <article class="card"><h3>EDR</h3><p>На рабочей станции сработала защита. Инженер смотрит процесс, путь к файлу, пользователя и решает, это угроза или ложное срабатывание.</p></article>
+          <article class="card"><h3>DLP</h3><p>Сотрудник не может отправить рабочий файл. Инженер проверяет правило, категорию данных и делает безопасное исключение, если оно согласовано.</p></article>
+          <article class="card"><h3>VPN</h3><p>Пользователь не подключается удаленно. Инженер проверяет учетную запись, сертификат, политику доступа и журнал попыток входа.</p></article>
+          <article class="card"><h3>Мониторинг</h3><p>Панель показывает сбой агента. Инженер определяет масштаб: один компьютер, группа серверов или проблема в центральной консоли.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><span>Инструменты эксплуатации</span><a href="growth.html">Дальше: рост</a></div></footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
